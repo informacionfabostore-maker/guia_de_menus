@@ -15,5 +15,5 @@ la cocina mexicana se encuentra caraxteriza por su comida picante
  - agua de jamaica
  - tequila 
 
-
- 
+## consejos 
+usar ingredintes un poco mas picantes para algunos platos 
