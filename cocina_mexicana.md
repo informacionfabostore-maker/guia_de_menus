@@ -9,3 +9,11 @@ la cocina mexicana se encuentra caraxteriza por su comida picante
 - tacos
 - quesadillas 
 - enchiladas 
+
+## bebidas 
+ - agua orchata 
+ - agua de jamaica
+ - tequila 
+
+
+ 
