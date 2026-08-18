@@ -18,3 +18,8 @@ la cocina italiana rica en sus pastas y salsas
 - agua 0 
 - agua con gas
 - limonada 
+
+## consajos y sugerencias 
+
+usar mejores ingredintes mas fresco
+
