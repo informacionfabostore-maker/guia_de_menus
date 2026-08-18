@@ -9,3 +9,8 @@ estilo culinario mundialmente famoso por su gran refinamiento, el uso de ingredi
 - baggets 
 - pasta 
 
+## bebidas 
+- vino
+- shampaña
+- agua 
+- gaseosa 
