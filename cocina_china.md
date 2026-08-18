@@ -13,3 +13,6 @@ Se basa en el equilibrio de sabores (dulce, salado, ácido y picante), el uso de
 - Té Oolong
 - agua 
 - aguas de sabor 
+
+## consejos 
+El secreto principal de la cocina china es la técnica del stir-fry (salteado rápido a fuego muy alto) y tener todos los ingredientes picados y listos antes de encender la estufa
