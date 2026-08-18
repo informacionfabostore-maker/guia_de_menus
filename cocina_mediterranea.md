@@ -6,4 +6,8 @@
  ## platos principales 
  - plato1 
  - plato2
+
+ ## bebidas 
+ - agua1
+ - agua2
  
