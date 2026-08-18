@@ -6,3 +6,10 @@
 - Pollo Tikka Masala
 - Pan Naan
 - Biryani 
+
+## bebidas 
+- Masala Chai
+- Lassi
+- agua 
+- cerveza 
+
